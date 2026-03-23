@@ -26,3 +26,8 @@ def insertion_sort(lista):
             lista[j+1] = lista[j]
             j -= 1
         lista[j+1] = key
+Dependencies
+Python 3.14.2
+NumPy
+Math
+Matplotlib
